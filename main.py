@@ -66,6 +66,10 @@ async def data_bank():
     return {"message": "Data bank endpoint", "data": data}
 
 
+# For Vercel deployment, we need to expose the app
+app = app
+
+# Local development
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="0.0.0.0", port=8000)
